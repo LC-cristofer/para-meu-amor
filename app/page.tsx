@@ -188,26 +188,30 @@ function VideoSection() {
         initial={{ opacity: 0, y: 35 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.85 }}
-        className="mx-auto max-w-5xl rounded-[2rem] border border-white/20 bg-black/62 p-4 shadow-[0_40px_120px_rgba(0,0,0,0.7)] backdrop-blur-2xl sm:p-5"
+        className="mx-auto max-w-md rounded-[2rem] border border-white/20 bg-black/62 p-4 shadow-[0_40px_120px_rgba(0,0,0,0.7)] backdrop-blur-2xl sm:p-5"
       >
         <p className="mb-5 text-center text-xs uppercase tracking-[0.38em] text-rose-200/70">
           Nosso vídeo
         </p>
 
-        <video
-          controls
-          playsInline
-          preload="auto"
-          controlsList="nodownload"
-          className="w-full rounded-[1.5rem] bg-black"
-          style={{
-            aspectRatio: '16/9',
-            objectFit: 'contain',
-          }}
+        <div className="relative w-full overflow-hidden rounded-[1.5rem] bg-black shadow-2xl">
+          <iframe
+            className="h-[620px] w-full sm:h-[700px]"
+            src="https://www.youtube.com/embed/WaBR85CcvzM?rel=0&modestbranding=1&playsinline=1"
+            title="Nosso vídeo"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          />
+        </div>
+
+        <a
+          href="https://youtube.com/shorts/WaBR85CcvzM?feature=share"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 block text-center text-sm text-rose-100/70 underline underline-offset-4"
         >
-          <source src="/videos/videomaria.mp4?v=2" type="video/mp4" />
-          Seu navegador não suporta o elemento de vídeo.
-        </video>
+          Abrir vídeo no YouTube
+        </a>
       </motion.div>
     </section>
   )
