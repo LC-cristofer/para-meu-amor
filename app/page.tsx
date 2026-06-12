@@ -197,14 +197,15 @@ function VideoSection() {
         <video
           controls
           playsInline
-          preload="metadata"
+          preload="auto"
+          controlsList="nodownload"
           className="w-full rounded-[1.5rem] bg-black"
           style={{
             aspectRatio: '16/9',
             objectFit: 'contain',
           }}
         >
-          <source src="/videos/videomaria.mp4" type="video/mp4" />
+          <source src="/videos/videomaria.mp4?v=2" type="video/mp4" />
           Seu navegador não suporta o elemento de vídeo.
         </video>
       </motion.div>
