@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-playfair: 'Playfair Display', Georgia, serif;
+  --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #070810;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Scrollbar refinada */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #070810;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 168, 76, 0.3);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 168, 76, 0.6);
+}
+
+/* Seleção de texto */
+::selection {
+  background: rgba(90, 0, 32, 0.5);
+  color: #f5f0e8;
+}
+
+/* Glassmorphism base */
+.glass {
+  background: rgba(10, 10, 20, 0.5);
+  backdrop-filter: blur(24px) saturate(120%);
+  -webkit-backdrop-filter: blur(24px) saturate(120%);
+}
+
+/* Gold divider */
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.5), transparent);
+}
+
+/* Glow text effect */
+.glow-text {
+  text-shadow: 0 0 20px rgba(180, 30, 60, 0.5), 0 0 40px rgba(180, 30, 60, 0.2);
+}
+
+/* Video player custom */
+video::-webkit-media-controls-panel {
+  background: linear-gradient(to top, rgba(7, 8, 16, 0.95), transparent);
+}
+
+/* Perspective container */
+.perspective-800 {
+  perspective: 800px;
+}
